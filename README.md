@@ -63,16 +63,17 @@ http://localhost:3000/admin
 ### API to get a list of all services inside any category.
     GET /category/:categoryId/services (along with the price options);
 
-### Create an API to remove service from category.
+### API to remove service from category.
     DELETE /category/:categoryId/service/:serviceId
 
-### Create an API to update service as per the service schema.
+### API to update service as per the service schema.
     PUT /category/:categoryId/service/:serviceId
 
     (fields name, type, price, duration, options_type, remove_option_id )
 
-   ####   for price_options first i am checking in database if any price option related to 
-   #### service is present. if it is there i am updating it else i am creating a new one 
-   #### with this data price, duration, options_type.
+### For price options
+  for price_options first i am checking in database if any price option related to 
+  service is present. if it is there i am updating it else i am creating a new one 
+  with this data price, duration, options_type.
 
-   #### remove_option_id if it is provided i am removing the attacted price options
+#### remove_option_id if it is provided i am removing the attacted price options
